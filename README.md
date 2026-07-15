@@ -10,7 +10,7 @@ This project presents a simple 3D logo created using Onshape.
 - Software: Onshape
 
 ## Files
-- logo.stl
+- Part Studio 1.stl
 - screenshot.png
 
 ## Onshape Design
