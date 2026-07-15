@@ -4,7 +4,8 @@
 This project presents a simple 3D logo created using Onshape.
 
 ## Specifications
-- Logo thickness: 4 mm
+- Minimum feature width: 4 mm
+- Logo thickness (Extrude): 2 mm
 - Format: STL
 - Software: Onshape
 
